@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Snakes and Ladders</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      #board {
+        position: relative;
+        width: 600px; /* adjust to your PNG’s width */
+        height: 600px; /* adjust to your PNG’s height */
+        background: url("board.jpg") no-repeat center/cover;
+      }
+      .player {
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        transition: all 0.4s ease;
+      }
+      #player1 {
+        background: red;
+      }
+      #player2 {
+        background: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Snakes & Ladders</h2>
+    <button id="Dice">🎲 Roll Dice</button>
+    <p id="status"></p>
+
+    <div id="board">
+      <div id="player1" class="player"></div>
+      <div class="player" id="player2"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
