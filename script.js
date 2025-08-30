@@ -96,7 +96,8 @@ function movePlayer(player, position) {
     const coords = getCoordinates(position);
     const currentPlayer = player === 0 ? player1 : player2;
     currentPlayer.style.left = `${coords.x + cellCenter(player)}px`;
-    currentPlayer.style.top = `${coords.y + cellCenter(player)}px`;
+    // currentPlayer.style.top = `${coords.y + cellCenter(player)}px`;
+    currentPlayer.style.bottom = `${coords.y + cellCenter(player)}px`;
 }
 
 function getCoordinates(position) {
@@ -114,7 +115,8 @@ function getCoordinates(position) {
     else {
         x = (9 - col) * cell;
     }
-    const y = boardSize - (row + 1) * cell;
+    // const y = boardSize - (row + 1) * cell;
+    const y = (row ) * cell;
     return { x, y };
 }
 
